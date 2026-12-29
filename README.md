@@ -1,13 +1,13 @@
 # Agro Navjeevan
 
-A simple, responsive landing page for Agro Navjeevan organic manure, published with GitHub Pages.
+A responsive, single-page website for Agro Navjeevan's 2Q bio-stimulant product. The page organizes the product introduction, stated benefits, and contact information into a mobile-friendly layout.
 
-## Preview
+## GitHub Pages
 
-Once GitHub Pages is enabled for the `main` branch, the site will be available at:
+This site is intended for GitHub Pages from the `main` branch, root folder:
 
 https://mrigank-ent.github.io/agro-navjeevan/
 
-## Customize
+## Content notes
 
-Edit `index.html` to update the product description, benefits, colors, or contact details. Product-specific claims, application instructions, and contact information should be confirmed before adding them to the public site.
+Product advantages on the site reflect the descriptions supplied in screenshots of the existing website. They are presented as stated benefits, not guaranteed outcomes. Product packaging is a custom illustration rather than a photograph. Update `index.html` when verified product details, approved media, application directions, or additional contact information are available.
