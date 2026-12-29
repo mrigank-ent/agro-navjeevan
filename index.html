@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5eb">
+  <meta name="description" content="Agro Navjeevan — organic manure for healthier soil and thriving plants.">
+  <title>Agro Navjeevan | Grow with nature</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #203629;
+      --muted: #647367;
+      --green: #315d3b;
+      --green-dark: #23452d;
+      --lime: #d6e8a4;
+      --cream: #f6f5eb;
+      --paper: #fffef9;
+      --line: #e4e6d9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .topbar { padding: 22px 0; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 750; letter-spacing: -.03em; }
+    .brand-mark { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 14px; background: var(--green); color: white; }
+    .brand-mark svg { width: 23px; height: 23px; }
+    .nav-link { color: var(--green-dark); font-size: .94rem; font-weight: 650; text-decoration: none; }
+    .nav-link:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .hero { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 54px; padding: 64px 0 90px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--green); font-size: .78rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .eyebrow::before { width: 22px; height: 1px; background: currentColor; content: ""; }
+    h1 { max-width: 640px; margin: 17px 0 20px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(3rem, 6vw, 5.3rem); font-weight: 500; letter-spacing: -.065em; line-height: .99; }
+    h1 em { color: var(--green); font-weight: 400; }
+    .intro { max-width: 500px; color: var(--muted); font-size: 1.08rem; }
+    .button { display: inline-flex; align-items: center; gap: 12px; margin-top: 20px; padding: 13px 19px; border: 1px solid var(--green); border-radius: 999px; background: var(--green); color: white; font-size: .94rem; font-weight: 700; text-decoration: none; transition: background .2s, transform .2s; }
+    .button:hover { transform: translateY(-2px); background: var(--green-dark); }
+    .button span { font-size: 1.1rem; }
+    .art { position: relative; display: grid; min-height: 395px; place-items: center; overflow: hidden; border-radius: 48% 48% 22px 22px; background: #dfe8c9; }
+    .art::before, .art::after { position: absolute; border: 1px solid rgba(49, 93, 59, .15); border-radius: 50%; content: ""; }
+    .art::before { width: 280px; height: 280px; }
+    .art::after { width: 360px; height: 360px; }
+    .sun { position: absolute; top: 53px; right: 62px; width: 58px; height: 58px; border-radius: 50%; background: #f4c86b; }
+    .plant { z-index: 1; width: min(76%, 320px); height: auto; }
+    .art-note { position: absolute; z-index: 2; right: 20px; bottom: 20px; left: 20px; padding: 13px 16px; border: 1px solid rgba(255,255,255,.7); border-radius: 14px; background: rgba(255,254,249,.88); color: var(--green-dark); font-size: .85rem; font-weight: 650; text-align: center; backdrop-filter: blur(8px); }
+    .benefits { padding: 70px 0 78px; border-top: 1px solid var(--line); background: var(--paper); }
+    .section-heading { max-width: 620px; margin: 0 auto 38px; text-align: center; }
+    h2 { margin: 12px 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.1; }
+    .section-heading p { color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { padding: 25px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+    .card-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 14px; background: #edf2df; color: var(--green); font-size: 1.15rem; }
+    .card h3 { margin: 17px 0 7px; font-size: 1.04rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .closing { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px; margin: 68px auto; padding: 34px 38px; border-radius: 22px; background: var(--green-dark); color: white; }
+    .closing h2 { max-width: 580px; margin: 0; font-size: clamp(1.7rem, 3vw, 2.45rem); }
+    .closing p { margin: 9px 0 0; color: #d4dfd4; }
+    .closing .button { margin: 0; border-color: var(--lime); background: var(--lime); color: var(--green-dark); white-space: nowrap; }
+    .closing .button:hover { background: #e6f0ca; }
+    footer { padding: 22px 0 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 560px); }
+      .hero { grid-template-columns: 1fr; gap: 35px; padding: 48px 0 62px; }
+      .art { min-height: 320px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { padding: 22px; }
+      .closing { grid-template-columns: 1fr; margin: 46px auto; padding: 28px 24px; }
+      .closing .button { justify-self: start; }
+    }
+    @media (max-width: 420px) {
+      .nav-link { font-size: .84rem; }
+      .brand { font-size: .92rem; }
+      .footer-inner { flex-direction: column; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Agro Navjeevan home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20v-8m0 2C7.2 14 4 11.1 4 6c5.1 0 8 2.2 8 7Zm0-1c0-4 2.5-6.5 8-7 0 4.8-2.7 7-8 7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>Agro Navjeevan</span>
+      </a>
+      <a class="nav-link" href="#about">Our approach <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <span class="eyebrow">A little more life in every growing season</span>
+        <h1 id="hero-title">Grow well.<br><em>Grow naturally.</em></h1>
+        <p class="intro">Meet Agro Navjeevan: organic manure for people who believe healthy soil is where every good harvest begins.</p>
+        <a class="button" href="#about">Discover our approach <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="art" role="img" aria-label="Illustration of a green seedling growing from rich soil">
+        <span class="sun" aria-hidden="true"></span>
+        <svg class="plant" viewBox="0 0 320 300" fill="none" aria-hidden="true">
+          <path d="M160 229c-4-48 1-93 0-135" stroke="#315d3b" stroke-width="10" stroke-linecap="round"/>
+          <path d="M158 154c-51 2-82-23-80-73 47-3 81 18 80 73Z" fill="#78975a"/>
+          <path d="M161 128c2-48 31-76 81-73 0 47-28 76-81 73Z" fill="#315d3b"/>
+          <path d="M154 147 99 91m67 28 54-57" stroke="#dce7c7" stroke-width="3" stroke-linecap="round"/>
+          <path d="M66 233c35-13 68-18 94-18 30 0 62 6 94 18l-15 32H81l-15-32Z" fill="#765c3f"/>
+          <path d="M86 236c26-8 50-12 74-12 27 0 51 4 76 12" stroke="#9b7a52" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="111" cy="246" r="3" fill="#d5b879"/><circle cx="194" cy="239" r="3" fill="#d5b879"/><circle cx="216" cy="251" r="3" fill="#d5b879"/><circle cx="143" cy="237" r="2.5" fill="#d5b879"/>
+        </svg>
+        <div class="art-note">Good growth starts beneath the surface.</div>
+      </div>
+    </section>
+    <section class="benefits" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Rooted in nature</span>
+          <h2 id="about-title">Care for the soil.<br>Celebrate what grows.</h2>
+          <p>Organic manure is a natural way to support soil care. Give your plants and garden a thoughtful foundation for growth.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">✳</span>
+            <h3>Made for soil care</h3>
+            <p>Organic matter can help support soil structure and the growing environment around plant roots.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">♧</span>
+            <h3>Inspired by nature</h3>
+            <p>A nature-minded choice for gardeners and growers looking to care for their soil responsibly.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">☼</span>
+            <h3>For everyday growing</h3>
+            <p>Use in your growing routine according to the product directions and the needs of your plants.</p>
+          </article>
+        </div>
+        <div class="closing">
+          <div>
+            <h2>Start with the soil. See where it takes you.</h2>
+            <p>Agro Navjeevan organic manure — a natural beginning for healthier growing.</p>
+          </div>
+          <a class="button" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Agro Navjeevan</span>
+      <span>Grow with care. Grow with nature.</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
