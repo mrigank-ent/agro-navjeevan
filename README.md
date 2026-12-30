@@ -1,6 +1,6 @@
 # Agro Navjeevan
 
-A responsive, single-page website for Agro Navjeevan's 2Q bio-stimulant product. The page organizes the product introduction, stated benefits, and contact information into a mobile-friendly layout.
+A responsive, single-page website for Agro Navjeevan's 2Q organic manure product. The page organizes the product introduction, stated benefits, and contact information into a mobile-friendly layout.
 
 ## GitHub Pages
 
